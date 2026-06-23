@@ -1,0 +1,4 @@
+node_modules/
+labdesk.db
+labdesk.db-shm
+labdesk.db-wal
